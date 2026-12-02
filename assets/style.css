@@ -15,3 +15,7 @@ input{background:var(--field)}input::placeholder{color:var(--muted)}:focus-visib
 #Home a[href="#Installing-MCompact"]:has(b){display:inline-block;background:var(--button);color:var(--button-text);padding:8px 16px;border-radius:5px;text-decoration:none}footer{border-top:2px solid var(--wood)}
 ::selection{background:var(--button);color:var(--button-text)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Categorized reference tables */
+.reference-category { margin-top: 2rem; }
+.reference-category[hidden], .reference-category tr[hidden] { display: none !important; }
