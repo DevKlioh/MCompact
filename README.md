@@ -5,15 +5,11 @@
 <h1 align="center">MCompact</h1>
 <p align="center"><strong>All-in one core plugin</strong></p>
 <p align="center">
-  <a href="https://devklioh.github.io/MCompact/"><img src="https://img.shields.io/badge/Official-Wiki-56852D?style=for-the-badge" alt="Official Wiki"></a>
-  <a href="https://discord.gg/D9NkMAMTd3"><img src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord"></a>
+  <a href="https://devklioh.github.io/MCompact/"><strong>Official Wiki</strong></a> ·
+  <a href="https://discord.gg/D9NkMAMTd3"><strong>Join Discord</strong></a>
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-0.0.1-80502D" alt="Version 0.0.1">
-  <img src="https://img.shields.io/badge/Paper%20%2F%20Purpur-26.3%2B-56852D" alt="Paper / Purpur 26.3+">
-  <img src="https://img.shields.io/badge/Java-25-C28A39" alt="Java 25">
-  <img src="https://img.shields.io/badge/Clients-Java%20%26%20Bedrock-466522" alt="Java and Bedrock">
-</p>
+
+<p align="center"><strong>v0.0.1</strong> · Paper / Purpur 26.3+ · Java 25 · Java &amp; Bedrock</p>
 
 ## About MCompact
 
