@@ -1,0 +1,2282 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MCompact • Documentation</title><link rel="stylesheet" href="assets/style.css"></head><body><header><button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><a class="brand" href="#Home">M<span>Compact</span> <small>v0.0.1</small></a><button id="theme" aria-label="Toggle color theme">◐ Theme</button></header><aside id="sidebar"><div class="nav-label">DOCUMENTATION</div><nav><a href="#Home">Overview</a><h3>Getting started</h3><a href="#Introduction">Introduction</a><a href="#Installing-MCompact">Installing MCompact</a><a href="#Plugin-Breakdown">Plugin Breakdown</a><a href="#Improvements-over-CMI-and-EssentialsX">Improvements over CMI &amp; EssentialsX</a><a href="#Translation-and-Custom-Messages">Translation &amp; Custom Messages</a><a href="#Java-and-Bedrock">Java &amp; Bedrock</a><h3>Configuring MCompact</h3><a href="#Configuration">Configuration</a><a href="#Commands">Commands</a><a href="#Permissions">Permissions</a><a href="#FAQ">FAQs</a><h3>Modules</h3><a href="#Modules">Modules</a><h3>Reference</h3><a href="#Placeholders">Placeholders</a><a href="#Plugin-Soft-Dependencies">Plugin Soft Dependencies</a><a href="#Text-Commands">Text Commands</a><a href="#Integrations">Integrations</a></nav></aside><main><section id="Home" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Overview</h1><p align="center">
+<img alt="MCompact documentation" loading="eager" src="assets/mcompact-hero.png" width="100%"/>
+</p>
+<p align="center"><strong>Paper / Purpur 26.3+ · Java 25 · Version 0.0.1</strong></p>
+<p align="center">A compact Minecraft utility suite for Java and Bedrock communities.</p>
+<p align="center"><a href="#Installing-MCompact"><b>Get started</b></a> · <a href="#Commands">Commands</a> · <a href="#Permissions">Permissions</a></p>
+<hr/>
+<h2>Explore MCompact</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align:center">21 module categories</th>
+<th style="text-align:center">9 editable languages</th>
+<th style="text-align:center">Java + Bedrock</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">Utilities, economy and administration</td>
+<td style="text-align:center">Separate message YAML files</td>
+<td style="text-align:center">Inventory menus and native forms</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Getting Started</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>What you will find</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#Introduction">Introduction</a></td>
+<td>Discover the utility suite.</td>
+</tr>
+<tr>
+<td><a href="#Installing-MCompact">Installing MCompact</a></td>
+<td>Install and configure your server.</td>
+</tr>
+<tr>
+<td><a href="#Plugin-Breakdown">Plugin Breakdown</a></td>
+<td>Explore the core systems.</td>
+</tr>
+<tr>
+<td><a href="#Improvements-over-CMI-and-EssentialsX">Improvements over CMI &amp; EssentialsX</a></td>
+<td>Understand the design approach.</td>
+</tr>
+<tr>
+<td><a href="#Translation-and-Custom-Messages">Translation &amp; Custom Messages</a></td>
+<td>Customize nine languages.</td>
+</tr>
+<tr>
+<td><a href="#Java-and-Bedrock">Java &amp; Bedrock</a></td>
+<td>Explore crossplay interfaces.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Configuring MCompact</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>What you will find</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#Configuration">Configuration</a></td>
+<td>Configure your server.</td>
+</tr>
+<tr>
+<td><a href="#Commands">Commands</a></td>
+<td>Browse the command directory.</td>
+</tr>
+<tr>
+<td><a href="#Permissions">Permissions</a></td>
+<td>Manage access.</td>
+</tr>
+<tr>
+<td><a href="#FAQ">FAQ</a></td>
+<td>Find common answers.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Modules</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>What you will find</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#Modules">Module List</a></td>
+<td>Explore all 21 categories.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Reference</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>What you will find</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#Placeholders">Placeholders</a></td>
+<td>Use dynamic text.</td>
+</tr>
+<tr>
+<td><a href="#Plugin-Soft-Dependencies">Plugin Soft Dependencies</a></td>
+<td>Connect compatible plugins.</td>
+</tr>
+<tr>
+<td><a href="#Text-Commands">Text Commands</a></td>
+<td>Explore text formatting.</td>
+</tr>
+<tr>
+<td><a href="#Integrations">Integrations</a></td>
+<td>Connect external systems.</td>
+</tr>
+</tbody>
+</table></div>
+<hr/>
+<h2>Designed for crossplay</h2>
+<p align="center"><img alt="Illustrative teleport form" loading="eager" src="assets/bedrock-teleport.png" width="46%"/> <img alt="Illustrative payment form" loading="eager" src="assets/bedrock-payment.png" width="46%"/></p>
+<p><em>Illustrative form previews, not live screenshots. Native forms require compatible Floodgate integration.</em></p>
+<p><a href="#Java-and-Bedrock">Read the compatibility guide</a></p>
+<hr/>
+<p align="center"><strong>MCompact</strong> · Developed by Klioh_</p>
+</section><section id="Introduction" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Introduction</h1><p>MCompact v0.0.1 by Klioh_ combines player utilities, economy, administration, rewards and crossplay menus. Designed for Paper/Purpur 26.3+ with Java 25. See <a href="#Plugin-Breakdown">Plugin breakdown</a>.</p>
+</section><section id="Installing-MCompact" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Installing MCompact</h1><ol>
+<li>Back up and stop your Paper/Purpur server (intended target 26.3+, Java 25).</li>
+<li>Place <code>MCompact-v0.0.1.jar</code> in <code>plugins/</code>.</li>
+<li>Install optional integrations as needed.</li>
+<li>Start the server, configure generated YAML files and grant permissions.</li>
+<li>Test <code>/menu</code>, <code>/help</code> and <code>/balance</code>.</li>
+</ol>
+<p>Use <code>/mcompact reload</code> for supported settings; restart for storage changes.</p>
+</section><section id="Plugin-Breakdown" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Plugin Breakdown</h1><p>MCompact provides player utilities, travel, homes, warps, staff tools, punishments, world management, economy, kits, AFK rewards, MobOptimizer and native Bedrock forms. SQLite is the default storage option; MySQL and MariaDB are supported.</p>
+<h2>Economy</h2>
+<p>MCompact prefers ownership of <code>/balance</code>, <code>/pay</code>, <code>/eco</code> and <code>/announce</code>. AUTO selects supported external providers before internal economy on first use. Existing provider locks protect balances. External payments default to enabled; verify provider capabilities and use <code>/economyinfo</code>. Currency symbols and precision are configurable.</p>
+<pre><code class="language-yaml">economy:
+  mode: AUTO
+  payments:
+    allow-external: true
+</code></pre>
+<p>Never blindly retry uncertain external transactions.</p>
+</section><section id="Improvements-over-CMI-and-EssentialsX" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Improvements over CMI &amp; EssentialsX</h1><p>MCompact focuses on consolidated configuration, native Floodgate forms, integrated AFK and periodic rewards, mob population controls, external economy routing and nine editable message locales. These are design strengths, not claims that CMI or EssentialsX lack these features. No comparative performance or feature-parity benchmark is claimed.</p>
+</section><section id="Translation-and-Custom-Messages" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Translation &amp; Custom Messages</h1><p>Edit the individual files in <code>plugins/MCompact/messages/</code>. Select <code>language: es_ES</code> in <code>config.yml</code>, then run <code>/mcompact reload</code>. English is the default and fallback.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Language</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>en_US.yml</code></td>
+<td>English</td>
+</tr>
+<tr>
+<td><code>ja_JP.yml</code></td>
+<td>Japanese</td>
+</tr>
+<tr>
+<td><code>zh_CN.yml</code></td>
+<td>Simplified Chinese</td>
+</tr>
+<tr>
+<td><code>ru_RU.yml</code></td>
+<td>Russian</td>
+</tr>
+<tr>
+<td><code>hi_IN.yml</code></td>
+<td>Hindi</td>
+</tr>
+<tr>
+<td><code>id_ID.yml</code></td>
+<td>Indonesian</td>
+</tr>
+<tr>
+<td><code>fil_PH.yml</code></td>
+<td>Filipino / Tagalog</td>
+</tr>
+<tr>
+<td><code>pt_BR.yml</code></td>
+<td>Brazilian Portuguese</td>
+</tr>
+<tr>
+<td><code>es_ES.yml</code></td>
+<td>Spanish</td>
+</tr>
+</tbody>
+</table></div>
+<p>Preserve placeholders and color codes. Some hardcoded GUI labels and dynamic responses remain English. GUI and help text can also be configured in <code>others/gui.yml</code> and <code>messages/help.yml</code>.</p>
+</section><section id="Java-and-Bedrock" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Java &amp; Bedrock</h1><p>Java uses inventory menus. With Floodgate available, eligible Bedrock players can use native forms. <code>/guimode auto|inventory|form</code> selects the preferred interface. Native forms use text rather than inventory item models; inventory-based item editing and workstations remain inventory interactions. Some workflows use chat or text fallback. Both interfaces share backend permission and transaction checks. Test form submission, cancellation, reload and resource-pack rendering on your actual clients.</p>
+<h2>Form examples</h2>
+<p><img alt="Teleport request illustration" loading="lazy" src="assets/bedrock-teleport.png"/></p>
+<p><img alt="Payment form illustration" loading="lazy" src="assets/bedrock-payment.png"/></p>
+<p>Illustrations based on form fields in the source; not actual screenshots.</p>
+</section><section id="Configuration" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Configuration</h1><p>All paths are relative to <code>plugins/MCompact/</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config.yml</code></td>
+<td>AFK, announcements, confirmations, economy, migration, punishments, service costs, teleportation, utilities and advanced travel</td>
+</tr>
+<tr>
+<td><code>messages/&lt;locale&gt;.yml</code></td>
+<td>Messages and formatting</td>
+</tr>
+<tr>
+<td><code>messages/help.yml</code></td>
+<td>Help directory</td>
+</tr>
+<tr>
+<td><code>database/storage.yml</code></td>
+<td>Storage and backups</td>
+</tr>
+<tr>
+<td><code>others/administration.yml</code></td>
+<td>Staff tools</td>
+</tr>
+<tr>
+<td><code>others/commands.yml</code></td>
+<td>Commands and aliases</td>
+</tr>
+<tr>
+<td><code>others/gui.yml</code></td>
+<td>Menus and icons</td>
+</tr>
+<tr>
+<td><code>others/integrations.yml</code></td>
+<td>Optional integrations</td>
+</tr>
+<tr>
+<td><code>others/performance.yml</code></td>
+<td>Performance settings</td>
+</tr>
+<tr>
+<td><code>others/worlds.yml</code></td>
+<td>World settings</td>
+</tr>
+<tr>
+<td><code>kits.yml</code>, <code>rewards.yml</code></td>
+<td>Kits and rewards</td>
+</tr>
+<tr>
+<td><code>spawn.yml</code>, <code>motd.yml</code>, <code>rules.yml</code></td>
+<td>Spawn and server information</td>
+</tr>
+<tr>
+<td><code>MobOptimizer/MobGeneralSettings.yml</code></td>
+<td>Global mob rules</td>
+</tr>
+<tr>
+<td><code>MobOptimizer/worlds/&lt;world&gt;.yml</code></td>
+<td>World overrides</td>
+</tr>
+</tbody>
+</table></div>
+<p>Preserve YAML indentation and key names. Use <code>/mcompact reload</code> after supported changes; restart after storage changes. Back up configuration before editing. Messages support legacy colors and visual MiniMessage formatting, including gradients. Custom GUI models require a matching resource pack.</p>
+</section><section id="Commands" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Commands</h1><label class="filter">Filter commands <input type="search" data-filter="Commands" placeholder="Search names, descriptions, permissions…"><span aria-live="polite"></span></label><p>Use <code>/help</code> for permission-filtered help. Configure commands in <code>others/commands.yml</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Aliases</th>
+<th>Description</th>
+<th>Permission</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/mcompact</code></td>
+<td>—</td>
+<td>Browse plugin help, diagnostics and management actions</td>
+<td><code>mcompact.mcompact</code></td>
+</tr>
+<tr>
+<td><code>/help</code></td>
+<td>—</td>
+<td>Browse available commands</td>
+<td><code>mcompact.help</code></td>
+</tr>
+<tr>
+<td><code>/menu</code></td>
+<td>—</td>
+<td>Open the main plugin menu</td>
+<td><code>mcompact.menu</code></td>
+</tr>
+<tr>
+<td><code>/settings</code></td>
+<td>—</td>
+<td>Open personal settings</td>
+<td><code>mcompact.settings</code></td>
+</tr>
+<tr>
+<td><code>/guimode</code></td>
+<td>—</td>
+<td>Choose inventory or native Bedrock menu mode</td>
+<td><code>mcompact.guimode</code></td>
+</tr>
+<tr>
+<td><code>/utilities</code></td>
+<td>—</td>
+<td>Open the utilities menu</td>
+<td><code>mcompact.utilities</code></td>
+</tr>
+<tr>
+<td><code>/adminmenu</code></td>
+<td>—</td>
+<td>Open administrative tools</td>
+<td><code>mcompact.adminmenu</code></td>
+</tr>
+<tr>
+<td><code>/msg</code></td>
+<td>tell, w</td>
+<td>Send a private message</td>
+<td><code>mcompact.msg</code></td>
+</tr>
+<tr>
+<td><code>/reply</code></td>
+<td>r</td>
+<td>Reply to the last private conversation</td>
+<td><code>mcompact.reply</code></td>
+</tr>
+<tr>
+<td><code>/msgtoggle</code></td>
+<td>—</td>
+<td>Toggle incoming private messages</td>
+<td><code>mcompact.msgtoggle</code></td>
+</tr>
+<tr>
+<td><code>/ignore</code></td>
+<td>—</td>
+<td>Ignore a player</td>
+<td><code>mcompact.ignore</code></td>
+</tr>
+<tr>
+<td><code>/unignore</code></td>
+<td>—</td>
+<td>Stop ignoring a player</td>
+<td><code>mcompact.unignore</code></td>
+</tr>
+<tr>
+<td><code>/ignorelist</code></td>
+<td>—</td>
+<td>List ignored players</td>
+<td><code>mcompact.ignorelist</code></td>
+</tr>
+<tr>
+<td><code>/announce</code></td>
+<td>broadcast</td>
+<td>Broadcast a chat, bossbar or title announcement</td>
+<td><code>mcompact.announce</code></td>
+</tr>
+<tr>
+<td><code>/tpa</code></td>
+<td>—</td>
+<td>Request teleportation to a player</td>
+<td><code>mcompact.tpa</code></td>
+</tr>
+<tr>
+<td><code>/tpahere</code></td>
+<td>—</td>
+<td>Request a player to teleport to you</td>
+<td><code>mcompact.tpahere</code></td>
+</tr>
+<tr>
+<td><code>/tpaccept</code></td>
+<td>—</td>
+<td>Accept a teleport request</td>
+<td><code>mcompact.tpaccept</code></td>
+</tr>
+<tr>
+<td><code>/tpadeny</code></td>
+<td>—</td>
+<td>Decline a teleport request</td>
+<td><code>mcompact.tpadeny</code></td>
+</tr>
+<tr>
+<td><code>/tpacancel</code></td>
+<td>—</td>
+<td>Cancel a pending teleport request</td>
+<td><code>mcompact.tpacancel</code></td>
+</tr>
+<tr>
+<td><code>/tptoggle</code></td>
+<td>—</td>
+<td>Toggle incoming teleport requests</td>
+<td><code>mcompact.tptoggle</code></td>
+</tr>
+<tr>
+<td><code>/tpoffline</code></td>
+<td>tpo</td>
+<td>Manage offline teleport preference</td>
+<td><code>mcompact.tpoffline</code></td>
+</tr>
+<tr>
+<td><code>/tpauto</code></td>
+<td>—</td>
+<td>Toggle automatic teleport request acceptance</td>
+<td><code>mcompact.tpauto</code></td>
+</tr>
+<tr>
+<td><code>/rtp</code></td>
+<td>—</td>
+<td>Teleport to a random safe location</td>
+<td><code>mcompact.rtp</code></td>
+</tr>
+<tr>
+<td><code>/tp</code></td>
+<td>—</td>
+<td>Teleport to a player or destination</td>
+<td><code>mcompact.tp</code></td>
+</tr>
+<tr>
+<td><code>/tphere</code></td>
+<td>—</td>
+<td>Teleport a player to you</td>
+<td><code>mcompact.tphere</code></td>
+</tr>
+<tr>
+<td><code>/tpall</code></td>
+<td>—</td>
+<td>Teleport players to your location</td>
+<td><code>mcompact.tpall</code></td>
+</tr>
+<tr>
+<td><code>/tppos</code></td>
+<td>—</td>
+<td>Teleport to specified coordinates</td>
+<td><code>mcompact.tppos</code></td>
+</tr>
+<tr>
+<td><code>/top</code></td>
+<td>—</td>
+<td>Teleport to the surface above you</td>
+<td><code>mcompact.top</code></td>
+</tr>
+<tr>
+<td><code>/jump</code></td>
+<td>—</td>
+<td>Teleport toward the targeted block</td>
+<td><code>mcompact.jump</code></td>
+</tr>
+<tr>
+<td><code>/back</code></td>
+<td>—</td>
+<td>Return to your previous location</td>
+<td><code>mcompact.back</code></td>
+</tr>
+<tr>
+<td><code>/sethome</code></td>
+<td>—</td>
+<td>Save a home location</td>
+<td><code>mcompact.sethome</code></td>
+</tr>
+<tr>
+<td><code>/home</code></td>
+<td>—</td>
+<td>Teleport to a saved home</td>
+<td><code>mcompact.home</code></td>
+</tr>
+<tr>
+<td><code>/homes</code></td>
+<td>—</td>
+<td>Browse saved homes</td>
+<td><code>mcompact.homes</code></td>
+</tr>
+<tr>
+<td><code>/delhome</code></td>
+<td>—</td>
+<td>Delete a saved home</td>
+<td><code>mcompact.delhome</code></td>
+</tr>
+<tr>
+<td><code>/renamehome</code></td>
+<td>—</td>
+<td>Rename a saved home</td>
+<td><code>mcompact.renamehome</code></td>
+</tr>
+<tr>
+<td><code>/movehome</code></td>
+<td>—</td>
+<td>Update a home to your current location</td>
+<td><code>mcompact.movehome</code></td>
+</tr>
+<tr>
+<td><code>/homeicon</code></td>
+<td>—</td>
+<td>Change a home menu icon</td>
+<td><code>mcompact.homeicon</code></td>
+</tr>
+<tr>
+<td><code>/homeinfo</code></td>
+<td>—</td>
+<td>Inspect a saved home</td>
+<td><code>mcompact.homeinfo</code></td>
+</tr>
+<tr>
+<td><code>/otherhomes</code></td>
+<td>—</td>
+<td>Browse another player's homes</td>
+<td><code>mcompact.otherhomes</code></td>
+</tr>
+<tr>
+<td><code>/otherhome</code></td>
+<td>—</td>
+<td>Teleport to another player's home</td>
+<td><code>mcompact.otherhome</code></td>
+</tr>
+<tr>
+<td><code>/homeshare</code></td>
+<td>—</td>
+<td>Set home visibility</td>
+<td><code>mcompact.homeshare</code></td>
+</tr>
+<tr>
+<td><code>/homeinvite</code></td>
+<td>—</td>
+<td>Grant a player access to a home</td>
+<td><code>mcompact.homeinvite</code></td>
+</tr>
+<tr>
+<td><code>/homeuninvite</code></td>
+<td>—</td>
+<td>Revoke home access</td>
+<td><code>mcompact.homeuninvite</code></td>
+</tr>
+<tr>
+<td><code>/visithome</code></td>
+<td>—</td>
+<td>Visit a shared home</td>
+<td><code>mcompact.visithome</code></td>
+</tr>
+<tr>
+<td><code>/warpcategory</code></td>
+<td>—</td>
+<td>List accessible warps in a category</td>
+<td><code>mcompact.warpcategory</code></td>
+</tr>
+<tr>
+<td><code>/warpdiscover</code></td>
+<td>—</td>
+<td>Discover a nearby warp</td>
+<td><code>mcompact.warpdiscover</code></td>
+</tr>
+<tr>
+<td><code>/warp</code></td>
+<td>—</td>
+<td>Teleport to a server warp</td>
+<td><code>mcompact.warp</code></td>
+</tr>
+<tr>
+<td><code>/warps</code></td>
+<td>—</td>
+<td>Browse server warps</td>
+<td><code>mcompact.warps</code></td>
+</tr>
+<tr>
+<td><code>/setwarp</code></td>
+<td>—</td>
+<td>Create a server warp</td>
+<td><code>mcompact.setwarp</code></td>
+</tr>
+<tr>
+<td><code>/delwarp</code></td>
+<td>—</td>
+<td>Delete a server warp</td>
+<td><code>mcompact.delwarp</code></td>
+</tr>
+<tr>
+<td><code>/renamewarp</code></td>
+<td>—</td>
+<td>Rename a server warp</td>
+<td><code>mcompact.renamewarp</code></td>
+</tr>
+<tr>
+<td><code>/warpicon</code></td>
+<td>—</td>
+<td>Change a warp menu icon</td>
+<td><code>mcompact.warpicon</code></td>
+</tr>
+<tr>
+<td><code>/warpinfo</code></td>
+<td>—</td>
+<td>Inspect a server warp</td>
+<td><code>mcompact.warpinfo</code></td>
+</tr>
+<tr>
+<td><code>/spawn</code></td>
+<td>—</td>
+<td>Teleport to the configured spawn</td>
+<td><code>mcompact.spawn</code></td>
+</tr>
+<tr>
+<td><code>/setspawn</code></td>
+<td>—</td>
+<td>Set the server spawn</td>
+<td><code>mcompact.setspawn</code></td>
+</tr>
+<tr>
+<td><code>/craft</code></td>
+<td>workbench</td>
+<td>Open a crafting table</td>
+<td><code>mcompact.craft</code></td>
+</tr>
+<tr>
+<td><code>/enchantingtable</code></td>
+<td>etable</td>
+<td>Open an enchanting table</td>
+<td><code>mcompact.enchantingtable</code></td>
+</tr>
+<tr>
+<td><code>/enderchest</code></td>
+<td>ec</td>
+<td>Open your ender chest</td>
+<td><code>mcompact.enderchest</code></td>
+</tr>
+<tr>
+<td><code>/anvil</code></td>
+<td>—</td>
+<td>Open an anvil</td>
+<td><code>mcompact.anvil</code></td>
+</tr>
+<tr>
+<td><code>/smithingtable</code></td>
+<td>—</td>
+<td>Open a smithing table</td>
+<td><code>mcompact.smithingtable</code></td>
+</tr>
+<tr>
+<td><code>/grindstone</code></td>
+<td>—</td>
+<td>Open a grindstone</td>
+<td><code>mcompact.grindstone</code></td>
+</tr>
+<tr>
+<td><code>/stonecutter</code></td>
+<td>—</td>
+<td>Open a stonecutter</td>
+<td><code>mcompact.stonecutter</code></td>
+</tr>
+<tr>
+<td><code>/loom</code></td>
+<td>—</td>
+<td>Open a loom</td>
+<td><code>mcompact.loom</code></td>
+</tr>
+<tr>
+<td><code>/cartography</code></td>
+<td>—</td>
+<td>Open a cartography table</td>
+<td><code>mcompact.cartography</code></td>
+</tr>
+<tr>
+<td><code>/trash</code></td>
+<td>disposal</td>
+<td>Open a disposal inventory</td>
+<td><code>mcompact.trash</code></td>
+</tr>
+<tr>
+<td><code>/repair</code></td>
+<td>—</td>
+<td>Repair the held item</td>
+<td><code>mcompact.repair</code></td>
+</tr>
+<tr>
+<td><code>/repairall</code></td>
+<td>—</td>
+<td>Repair eligible inventory items</td>
+<td><code>mcompact.repairall</code></td>
+</tr>
+<tr>
+<td><code>/feed</code></td>
+<td>—</td>
+<td>Restore hunger</td>
+<td><code>mcompact.feed</code></td>
+</tr>
+<tr>
+<td><code>/heal</code></td>
+<td>—</td>
+<td>Restore health</td>
+<td><code>mcompact.heal</code></td>
+</tr>
+<tr>
+<td><code>/hat</code></td>
+<td>—</td>
+<td>Equip the held item as a hat</td>
+<td><code>mcompact.hat</code></td>
+</tr>
+<tr>
+<td><code>/fly</code></td>
+<td>—</td>
+<td>Toggle flight</td>
+<td><code>mcompact.fly</code></td>
+</tr>
+<tr>
+<td><code>/flyspeed</code></td>
+<td>—</td>
+<td>Set flight speed</td>
+<td><code>mcompact.flyspeed</code></td>
+</tr>
+<tr>
+<td><code>/walkspeed</code></td>
+<td>—</td>
+<td>Set walking speed</td>
+<td><code>mcompact.walkspeed</code></td>
+</tr>
+<tr>
+<td><code>/condense</code></td>
+<td>—</td>
+<td>Combine eligible items into blocks</td>
+<td><code>mcompact.condense</code></td>
+</tr>
+<tr>
+<td><code>/uncondense</code></td>
+<td>—</td>
+<td>Convert eligible blocks into items</td>
+<td><code>mcompact.uncondense</code></td>
+</tr>
+<tr>
+<td><code>/extinguish</code></td>
+<td>—</td>
+<td>Extinguish fire on a player</td>
+<td><code>mcompact.extinguish</code></td>
+</tr>
+<tr>
+<td><code>/near</code></td>
+<td>—</td>
+<td>List nearby visible players</td>
+<td><code>mcompact.near</code></td>
+</tr>
+<tr>
+<td><code>/suicide</code></td>
+<td>—</td>
+<td>Kill your own character</td>
+<td><code>mcompact.suicide</code></td>
+</tr>
+<tr>
+<td><code>/ping</code></td>
+<td>—</td>
+<td>Display player latency</td>
+<td><code>mcompact.ping</code></td>
+</tr>
+<tr>
+<td><code>/playtime</code></td>
+<td>—</td>
+<td>Display recorded playtime</td>
+<td><code>mcompact.playtime</code></td>
+</tr>
+<tr>
+<td><code>/seen</code></td>
+<td>—</td>
+<td>Inspect player activity information</td>
+<td><code>mcompact.seen</code></td>
+</tr>
+<tr>
+<td><code>/gamemode</code></td>
+<td>gm</td>
+<td>Change a player's game mode</td>
+<td><code>mcompact.gamemode</code></td>
+</tr>
+<tr>
+<td><code>/gmc</code></td>
+<td>—</td>
+<td>Switch to creative mode</td>
+<td><code>mcompact.gmc</code></td>
+</tr>
+<tr>
+<td><code>/gms</code></td>
+<td>—</td>
+<td>Switch to survival mode</td>
+<td><code>mcompact.gms</code></td>
+</tr>
+<tr>
+<td><code>/gma</code></td>
+<td>—</td>
+<td>Switch to adventure mode</td>
+<td><code>mcompact.gma</code></td>
+</tr>
+<tr>
+<td><code>/gmsp</code></td>
+<td>—</td>
+<td>Switch to spectator mode</td>
+<td><code>mcompact.gmsp</code></td>
+</tr>
+<tr>
+<td><code>/vanish</code></td>
+<td>v</td>
+<td>Toggle staff visibility</td>
+<td><code>mcompact.vanish</code></td>
+</tr>
+<tr>
+<td><code>/god</code></td>
+<td>—</td>
+<td>Toggle damage protection</td>
+<td><code>mcompact.god</code></td>
+</tr>
+<tr>
+<td><code>/invsee</code></td>
+<td>—</td>
+<td>Inspect a player's inventory</td>
+<td><code>mcompact.invsee</code></td>
+</tr>
+<tr>
+<td><code>/ecsee</code></td>
+<td>—</td>
+<td>Inspect a player's ender chest</td>
+<td><code>mcompact.ecsee</code></td>
+</tr>
+<tr>
+<td><code>/clearinventory</code></td>
+<td>—</td>
+<td>Clear a player's inventory</td>
+<td><code>mcompact.clearinventory</code></td>
+</tr>
+<tr>
+<td><code>/freeze</code></td>
+<td>—</td>
+<td>Restrict a player's movement</td>
+<td><code>mcompact.freeze</code></td>
+</tr>
+<tr>
+<td><code>/unfreeze</code></td>
+<td>—</td>
+<td>Remove movement restrictions</td>
+<td><code>mcompact.unfreeze</code></td>
+</tr>
+<tr>
+<td><code>/sudo</code></td>
+<td>—</td>
+<td>Execute an allowed command as another player</td>
+<td><code>mcompact.sudo</code></td>
+</tr>
+<tr>
+<td><code>/kill</code></td>
+<td>—</td>
+<td>Kill a target player</td>
+<td><code>mcompact.kill</code></td>
+</tr>
+<tr>
+<td><code>/speed</code></td>
+<td>—</td>
+<td>Change player movement speed</td>
+<td><code>mcompact.speed</code></td>
+</tr>
+<tr>
+<td><code>/whois</code></td>
+<td>—</td>
+<td>Inspect player information</td>
+<td><code>mcompact.whois</code></td>
+</tr>
+<tr>
+<td><code>/itemname</code></td>
+<td>—</td>
+<td>Change the held item's name</td>
+<td><code>mcompact.itemname</code></td>
+</tr>
+<tr>
+<td><code>/itemlore</code></td>
+<td>—</td>
+<td>Change the held item's lore</td>
+<td><code>mcompact.itemlore</code></td>
+</tr>
+<tr>
+<td><code>/enchant</code></td>
+<td>—</td>
+<td>Apply an enchantment to the held item</td>
+<td><code>mcompact.enchant</code></td>
+</tr>
+<tr>
+<td><code>/more</code></td>
+<td>—</td>
+<td>Fill the held item stack</td>
+<td><code>mcompact.more</code></td>
+</tr>
+<tr>
+<td><code>/give</code></td>
+<td>—</td>
+<td>Give an item to a player</td>
+<td><code>mcompact.give</code></td>
+</tr>
+<tr>
+<td><code>/giveall</code></td>
+<td>—</td>
+<td>Give an item to online players</td>
+<td><code>mcompact.giveall</code></td>
+</tr>
+<tr>
+<td><code>/staffchat</code></td>
+<td>sc</td>
+<td>Use staff-only chat</td>
+<td><code>mcompact.staffchat</code></td>
+</tr>
+<tr>
+<td><code>/maintenance</code></td>
+<td>—</td>
+<td>Manage maintenance mode</td>
+<td><code>mcompact.maintenance</code></td>
+</tr>
+<tr>
+<td><code>/socialspy</code></td>
+<td>—</td>
+<td>Toggle private message monitoring</td>
+<td><code>mcompact.socialspy</code></td>
+</tr>
+<tr>
+<td><code>/clearchat</code></td>
+<td>—</td>
+<td>Clear visible chat history</td>
+<td><code>mcompact.clearchat</code></td>
+</tr>
+<tr>
+<td><code>/iteminfo</code></td>
+<td>—</td>
+<td>Inspect held item information</td>
+<td><code>mcompact.iteminfo</code></td>
+</tr>
+<tr>
+<td><code>/unbreakable</code></td>
+<td>—</td>
+<td>Toggle held item unbreakability</td>
+<td><code>mcompact.unbreakable</code></td>
+</tr>
+<tr>
+<td><code>/kick</code></td>
+<td>—</td>
+<td>Disconnect a player</td>
+<td><code>mcompact.kick</code></td>
+</tr>
+<tr>
+<td><code>/kickall</code></td>
+<td>—</td>
+<td>Disconnect players</td>
+<td><code>mcompact.kickall</code></td>
+</tr>
+<tr>
+<td><code>/ban</code></td>
+<td>—</td>
+<td>Ban a player</td>
+<td><code>mcompact.ban</code></td>
+</tr>
+<tr>
+<td><code>/tempban</code></td>
+<td>—</td>
+<td>Temporarily ban a player</td>
+<td><code>mcompact.tempban</code></td>
+</tr>
+<tr>
+<td><code>/ban-ip</code></td>
+<td>—</td>
+<td>Ban an IP address</td>
+<td><code>mcompact.ban-ip</code></td>
+</tr>
+<tr>
+<td><code>/tempban-ip</code></td>
+<td>—</td>
+<td>Temporarily ban an IP address</td>
+<td><code>mcompact.tempban-ip</code></td>
+</tr>
+<tr>
+<td><code>/unban</code></td>
+<td>—</td>
+<td>Remove a player ban</td>
+<td><code>mcompact.unban</code></td>
+</tr>
+<tr>
+<td><code>/unban-ip</code></td>
+<td>—</td>
+<td>Remove an IP ban</td>
+<td><code>mcompact.unban-ip</code></td>
+</tr>
+<tr>
+<td><code>/banlist</code></td>
+<td>—</td>
+<td>List bans</td>
+<td><code>mcompact.banlist</code></td>
+</tr>
+<tr>
+<td><code>/mute</code></td>
+<td>—</td>
+<td>Mute a player</td>
+<td><code>mcompact.mute</code></td>
+</tr>
+<tr>
+<td><code>/tempmute</code></td>
+<td>—</td>
+<td>Temporarily mute a player</td>
+<td><code>mcompact.tempmute</code></td>
+</tr>
+<tr>
+<td><code>/unmute</code></td>
+<td>—</td>
+<td>Remove a player mute</td>
+<td><code>mcompact.unmute</code></td>
+</tr>
+<tr>
+<td><code>/warn</code></td>
+<td>—</td>
+<td>Issue a moderation warning</td>
+<td><code>mcompact.warn</code></td>
+</tr>
+<tr>
+<td><code>/history</code></td>
+<td>—</td>
+<td>Inspect punishment history</td>
+<td><code>mcompact.history</code></td>
+</tr>
+<tr>
+<td><code>/checkban</code></td>
+<td>—</td>
+<td>Inspect ban status</td>
+<td><code>mcompact.checkban</code></td>
+</tr>
+<tr>
+<td><code>/checkmute</code></td>
+<td>—</td>
+<td>Inspect mute status</td>
+<td><code>mcompact.checkmute</code></td>
+</tr>
+<tr>
+<td><code>/punishconfirm</code></td>
+<td>—</td>
+<td>Confirm a pending punishment</td>
+<td><code>mcompact.punishconfirm</code></td>
+</tr>
+<tr>
+<td><code>/day</code></td>
+<td>—</td>
+<td>Set world time to day</td>
+<td><code>mcompact.day</code></td>
+</tr>
+<tr>
+<td><code>/night</code></td>
+<td>—</td>
+<td>Set world time to night</td>
+<td><code>mcompact.night</code></td>
+</tr>
+<tr>
+<td><code>/time</code></td>
+<td>—</td>
+<td>Inspect or change world time</td>
+<td><code>mcompact.time</code></td>
+</tr>
+<tr>
+<td><code>/weather</code></td>
+<td>—</td>
+<td>Change world weather</td>
+<td><code>mcompact.weather</code></td>
+</tr>
+<tr>
+<td><code>/sun</code></td>
+<td>—</td>
+<td>Set clear weather</td>
+<td><code>mcompact.sun</code></td>
+</tr>
+<tr>
+<td><code>/rain</code></td>
+<td>—</td>
+<td>Set rainy weather</td>
+<td><code>mcompact.rain</code></td>
+</tr>
+<tr>
+<td><code>/thunder</code></td>
+<td>—</td>
+<td>Set thunderstorm weather</td>
+<td><code>mcompact.thunder</code></td>
+</tr>
+<tr>
+<td><code>/ptime</code></td>
+<td>—</td>
+<td>Manage personal time</td>
+<td><code>mcompact.ptime</code></td>
+</tr>
+<tr>
+<td><code>/pweather</code></td>
+<td>—</td>
+<td>Manage personal weather</td>
+<td><code>mcompact.pweather</code></td>
+</tr>
+<tr>
+<td><code>/world</code></td>
+<td>—</td>
+<td>Teleport to a world</td>
+<td><code>mcompact.world</code></td>
+</tr>
+<tr>
+<td><code>/worldinfo</code></td>
+<td>—</td>
+<td>Inspect world information</td>
+<td><code>mcompact.worldinfo</code></td>
+</tr>
+<tr>
+<td><code>/seed</code></td>
+<td>—</td>
+<td>Display a world seed</td>
+<td><code>mcompact.seed</code></td>
+</tr>
+<tr>
+<td><code>/worlds</code></td>
+<td>—</td>
+<td>List available worlds</td>
+<td><code>mcompact.worlds</code></td>
+</tr>
+<tr>
+<td><code>/worldmenu</code></td>
+<td>—</td>
+<td>Open world management menu</td>
+<td><code>mcompact.worldmenu</code></td>
+</tr>
+<tr>
+<td><code>/worldrule</code></td>
+<td>—</td>
+<td>Inspect or change supported world rules</td>
+<td><code>mcompact.worldrule</code></td>
+</tr>
+<tr>
+<td><code>/worldborder</code></td>
+<td>—</td>
+<td>Manage world border settings</td>
+<td><code>mcompact.worldborder</code></td>
+</tr>
+<tr>
+<td><code>/worldspawn</code></td>
+<td>—</td>
+<td>Manage world spawn location</td>
+<td><code>mcompact.worldspawn</code></td>
+</tr>
+<tr>
+<td><code>/balances</code></td>
+<td>—</td>
+<td>View available currency balances</td>
+<td><code>mcompact.balances</code></td>
+</tr>
+<tr>
+<td><code>/economymenu</code></td>
+<td>—</td>
+<td>Open economy administration menu</td>
+<td><code>mcompact.economymenu</code></td>
+</tr>
+<tr>
+<td><code>/wallet</code></td>
+<td>—</td>
+<td>Open your currency wallet</td>
+<td><code>mcompact.wallet</code></td>
+</tr>
+<tr>
+<td><code>/currencies</code></td>
+<td>—</td>
+<td>List configured currencies</td>
+<td><code>mcompact.currencies</code></td>
+</tr>
+<tr>
+<td><code>/balance</code></td>
+<td>bal</td>
+<td>View a currency balance</td>
+<td><code>mcompact.balance</code></td>
+</tr>
+<tr>
+<td><code>/pay</code></td>
+<td>—</td>
+<td>Transfer currency to another player</td>
+<td><code>mcompact.pay</code></td>
+</tr>
+<tr>
+<td><code>/baltop</code></td>
+<td>—</td>
+<td>View balance rankings</td>
+<td><code>mcompact.baltop</code></td>
+</tr>
+<tr>
+<td><code>/eco</code></td>
+<td>—</td>
+<td>Manage player balances</td>
+<td><code>mcompact.eco</code></td>
+</tr>
+<tr>
+<td><code>/paytoggle</code></td>
+<td>—</td>
+<td>Toggle incoming payments</td>
+<td><code>mcompact.paytoggle</code></td>
+</tr>
+<tr>
+<td><code>/transactions</code></td>
+<td>—</td>
+<td>Inspect payment history</td>
+<td><code>mcompact.transactions</code></td>
+</tr>
+<tr>
+<td><code>/economyinfo</code></td>
+<td>—</td>
+<td>Inspect economy provider information</td>
+<td><code>mcompact.economyinfo</code></td>
+</tr>
+<tr>
+<td><code>/kit</code></td>
+<td>—</td>
+<td>Claim a kit</td>
+<td><code>mcompact.kit</code></td>
+</tr>
+<tr>
+<td><code>/kits</code></td>
+<td>—</td>
+<td>Browse available kits</td>
+<td><code>mcompact.kits</code></td>
+</tr>
+<tr>
+<td><code>/kitpreview</code></td>
+<td>—</td>
+<td>Preview kit contents</td>
+<td><code>mcompact.kitpreview</code></td>
+</tr>
+<tr>
+<td><code>/kitadmin</code></td>
+<td>—</td>
+<td>Manage kit definitions</td>
+<td><code>mcompact.kitadmin</code></td>
+</tr>
+<tr>
+<td><code>/afk</code></td>
+<td>—</td>
+<td>Toggle away status or manage AFK regions</td>
+<td><code>mcompact.afk</code></td>
+</tr>
+<tr>
+<td><code>/rewards</code></td>
+<td>—</td>
+<td>Browse or claim player rewards</td>
+<td><code>mcompact.rewards</code></td>
+</tr>
+<tr>
+<td><code>/nick</code></td>
+<td>nickname</td>
+<td>Set a cosmetic nickname</td>
+<td><code>mcompact.nick</code></td>
+</tr>
+<tr>
+<td><code>/realname</code></td>
+<td>—</td>
+<td>Resolve an online nickname</td>
+<td><code>mcompact.realname</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Examples: <code>/pay Alex 100</code>, <code>/eco give Alex 100</code>, <code>/guimode form</code>, <code>/mcompact reload</code>. Follow confirmation prompts.</p>
+</section><section id="Permissions" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Permissions</h1><label class="filter">Filter permissions <input type="search" data-filter="Permissions" placeholder="Search names, descriptions, permissions…"><span aria-live="polite"></span></label><p>Grant permissions using your permission manager. Defaults below are declared in the plugin descriptor.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mcompact.ping.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.playtime.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.nick</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.nick.color</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.nick.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.realname</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards.weekly</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards.monthly</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards.streak</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards.multiplier.vip</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards.daily</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards.playtime</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.rewards.milestone</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.afk.admin</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.afk.multiplier.vip</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.afk.rewards</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.afk</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.afk.auto.bypass</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.afk.kick.bypass</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.kitadmin</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.kitpreview</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.kit</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.kits</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.kit.starter</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.kick</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.kickall</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.ban</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.tempban</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.ban-ip</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.tempban-ip</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.unban</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.unban-ip</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.banlist</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.mute</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.tempmute</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.unmute</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.warn</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.history</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.checkban</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.checkmute</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.punishconfirm</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.punishments.offline</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.punishments.notify</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.kickall.bypass</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.adminmenu</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.iteminfo</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.unbreakable</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.heal.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.feed.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.extinguish.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.fly.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.repair.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.repairall.others</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.utilities</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.enchantingtable</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.menu</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.teleport.cost.bypass</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.guimode</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.otherhomes</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.otherhome</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.balances</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.economymenu</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.wallet</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.currencies</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.balance</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.pay</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.baltop</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.eco</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.eco.refund</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.eco.recovery</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.eco.audit</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.paytoggle</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.transactions</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.economyinfo</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.mcompact</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.msg</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.reply</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.announce</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.tpa</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tpahere</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tpaccept</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tpadeny</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tpacancel</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tptoggle</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tpoffline</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.sethome</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.home</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.homes</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.delhome</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.spawn</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.setspawn</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.warp</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.warps</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.setwarp</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.delwarp</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.msgtoggle</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.help</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.admin.audit.read</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.reload</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.back</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.ignore</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.unignore</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.ignorelist</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.renamehome</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.movehome</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tpauto</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.rtp</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.tp</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.tphere</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.tpall</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.tppos</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.top</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.jump</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.teleport.bypass.world</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.teleport.bypass.safety</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.teleport.bypass.cooldown</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.teleport.bypass.warmup</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.settings</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.homeicon</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.homeinfo</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.warpicon</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.warpinfo</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.renamewarp</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.homes.unlimited</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.craft</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.enderchest</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.anvil</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.smithingtable</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.grindstone</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.stonecutter</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.loom</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.cartography</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.trash</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.repair</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.repairall</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.feed</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.heal</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.hat</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.fly</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.flyspeed</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.walkspeed</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.condense</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.uncondense</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.extinguish</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.near</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.suicide</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.ping</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.playtime</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.seen</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.utilities.bypass.cooldown</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.gamemode</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.gmc</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.gms</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.gma</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.gmsp</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.vanish</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.god</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.invsee</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.ecsee</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.clearinventory</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.freeze</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.unfreeze</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.sudo</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.kill</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.speed</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.whois</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.itemname</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.itemlore</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.enchant</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.more</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.give</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.giveall</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.staffchat</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.maintenance</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.socialspy</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.clearchat</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.vanish.see</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.maintenance.bypass</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.admin.override</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.admin.protected</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.day</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.night</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.time</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.weather</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.sun</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.rain</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.thunder</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.ptime</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.pweather</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.world</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.worldinfo</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.seed</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.worlds</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.worldmenu</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.worldrule</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.worldborder</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.worldspawn</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.world.bypass</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.world.commands.bypass</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.craft</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.enderchest</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.anvil</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.repair</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.repairall</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.heal</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.feed</code></td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>mcompact.migration</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.sethome</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.service.cost.bypass.fly</code></td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>mcompact.homeshare</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.homeinvite</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.homeuninvite</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.visithome</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.warpcategory</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.warpdiscover</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>mcompact.warp.discovery.bypass</code></td>
+<td>op</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="FAQ" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>FAQs</h1><p><strong>Do I need every integration?</strong> No. Optional plugins enable specific features.</p>
+<p><strong>Can Bedrock players use menus?</strong> Yes, eligible Floodgate players can use native forms; inventory or text fallback is available.</p>
+<p><strong>Can I customize colors and messages?</strong> Yes, through the messages and GUI settings.</p>
+<p><strong>Can I use multiple currencies?</strong> Yes, subject to provider precision and availability.</p>
+<p><strong>Does MCompact guarantee zero lag or duplication?</strong> No. It includes performance controls and transaction safeguards, but live workload and provider behavior matter.</p>
+</section><section id="Modules" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Modules</h1><ul>
+<li>Core and help</li>
+<li>Menus and settings</li>
+<li>Messaging</li>
+<li>Announcements</li>
+<li>Teleportation and RTP</li>
+<li>Homes and sharing</li>
+<li>Warps and discovery</li>
+<li>Spawn</li>
+<li>Player utilities</li>
+<li>Nicknames</li>
+<li>Administration</li>
+<li>Punishments</li>
+<li>World management</li>
+<li>Economy</li>
+<li>Kits</li>
+<li>AFK regions</li>
+<li>Rewards</li>
+<li>MobOptimizer</li>
+<li>Crossplay</li>
+<li>Integrations</li>
+<li>Storage and backups</li>
+</ul>
+</section><section id="Placeholders" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Placeholders</h1><p>Requires PlaceholderAPI and enabled integration. Replace <code>&lt;currency&gt;</code> with a configured currency ID. Values may return <code>Unavailable</code> when the player, provider or storage is unavailable.</p>
+<ul>
+<li><code>%mcompact_balance%</code></li>
+<li><code>%mcompact_balance_&lt;currency&gt;%</code></li>
+<li><code>%mcompact_balance_formatted%</code></li>
+<li><code>%mcompact_balance_formatted_&lt;currency&gt;%</code></li>
+<li><code>%mcompact_currency_symbol_&lt;currency&gt;%</code></li>
+<li><code>%mcompact_economy_provider%</code></li>
+<li><code>%mcompact_afk%</code></li>
+<li><code>%mcompact_playtime_minutes%</code></li>
+<li><code>%mcompact_playtime_hours%</code></li>
+<li><code>%mcompact_ping%</code></li>
+<li><code>%mcompact_world%</code></li>
+<li><code>%mcompact_afk_rewards_today%</code></li>
+<li><code>%mcompact_nickname%</code></li>
+<li><code>%mcompact_nickname_plain%</code></li>
+</ul>
+</section><section id="Plugin-Soft-Dependencies" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Plugin Soft Dependencies</h1><ul>
+<li>LuckPerms</li>
+<li>DiscordSRV</li>
+<li>PlaceholderAPI</li>
+<li>Vault2</li>
+<li>Vault2.0</li>
+<li>floodgate</li>
+<li>Vault</li>
+<li>VaultUnlocked</li>
+<li>ExcellentEconomy</li>
+<li>PlayerPoints</li>
+<li>CoinsEngine</li>
+</ul>
+<p>Geyser provides crossplay connectivity; PrimaChat and Tabby have optional presentation integrations. See <a href="#Integrations">Integrations</a>.</p>
+</section><section id="Text-Commands" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Text Commands</h1><div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/msg Alex Hello!</code></td>
+<td>Private message</td>
+</tr>
+<tr>
+<td><code>/reply Hello!</code></td>
+<td>Reply</td>
+</tr>
+<tr>
+<td><code>/announce message Welcome!</code></td>
+<td>Chat announcement</td>
+</tr>
+<tr>
+<td><code>/announce bossbar Welcome!</code></td>
+<td>Boss bar</td>
+</tr>
+<tr>
+<td><code>/announce greetingtitle Welcome!</code></td>
+<td>Title</td>
+</tr>
+<tr>
+<td><code>/nick Example</code></td>
+<td>Nickname</td>
+</tr>
+</tbody>
+</table></div>
+<p>Visual formatting supports legacy <code>&amp;a</code>, RGB <code>&amp;#55FF99</code> and visual MiniMessage gradients such as <code>&lt;gradient:#55FF99:#55AAFF&gt;Welcome&lt;/gradient&gt;</code>. Interactive tags are not supported by the shared formatter.</p>
+</section><section id="Integrations" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Integrations</h1><div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plugin</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vault / VaultUnlocked / native Vault2</td>
+<td>Economy services</td>
+</tr>
+<tr>
+<td>ExcellentEconomy / CoinsEngine / PlayerPoints</td>
+<td>Direct currency adapters</td>
+</tr>
+<tr>
+<td>LuckPerms</td>
+<td>Permission-based access and rank settings</td>
+</tr>
+<tr>
+<td>PlaceholderAPI</td>
+<td>MCompact placeholders</td>
+</tr>
+<tr>
+<td>Floodgate</td>
+<td>Native Bedrock forms</td>
+</tr>
+<tr>
+<td>Geyser</td>
+<td>Crossplay environment</td>
+</tr>
+<tr>
+<td>DiscordSRV</td>
+<td>Optional event notifications</td>
+</tr>
+<tr>
+<td>PrimaChat / Tabby</td>
+<td>Nickname presentation integration</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use <code>/mcompact integrations</code> to inspect detection. Detection is not a runtime compatibility guarantee. Discord notifications are disabled by default. Configure <code>discordsrv.events</code> in <code>others/integrations.yml</code> with channel IDs and enable the desired events; <code>channels</code> supports multiple destinations. Keep credentials private. DisSRVPlus is not required or integrated.</p>
+</section><footer> MCompact · Developed by Klioh_ <a href="#Home">Back to top ↑</a></footer></main><script src="assets/script.js"></script></body></html>
