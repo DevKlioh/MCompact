@@ -1920,29 +1920,70 @@
 <p><strong>Can I customize colors and messages?</strong> Yes, through the messages and GUI settings.</p>
 <p><strong>Can I use multiple currencies?</strong> Yes, subject to provider precision and availability.</p>
 <p><strong>Does MCompact guarantee zero lag or duplication?</strong> No. It includes performance controls and transaction safeguards, but live workload and provider behavior matter.</p>
-</section><section id="Modules" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Modules</h1><ul>
-<li>Core and help</li>
-<li>Menus and settings</li>
-<li>Messaging</li>
-<li>Announcements</li>
-<li>Teleportation and RTP</li>
-<li>Homes and sharing</li>
-<li>Warps and discovery</li>
-<li>Spawn</li>
-<li>Player utilities</li>
-<li>Nicknames</li>
-<li>Administration</li>
-<li>Punishments</li>
-<li>World management</li>
-<li>Economy</li>
-<li>Kits</li>
-<li>AFK regions</li>
-<li>Rewards</li>
-<li>MobOptimizer</li>
-<li>Crossplay</li>
-<li>Integrations</li>
-<li>Storage and backups</li>
-</ul>
+</section><section id="Modules" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Modules</h1><p>Explore what each MCompact module does and how it can help manage your server. Features depend on configuration, permissions and optional integrations where applicable.</p>
+<h2>Core and help</h2>
+<p>Provides the main plugin management commands and an interactive help directory so players and administrators can discover available commands.</p>
+<p><strong>Related commands or reference:</strong> <code>/mcompact, /help</code></p>
+<h2>Menus and settings</h2>
+<p>Provides central player, utility and administration menus, plus personal preferences and interface selection.</p>
+<p><strong>Related commands or reference:</strong> <code>/menu, /settings, /utilities, /guimode</code></p>
+<h2>Messaging</h2>
+<p>Allows private conversations, quick replies, message toggles and player ignore lists.</p>
+<p><strong>Related commands or reference:</strong> <code>/msg, /reply, /ignore</code></p>
+<h2>Announcements</h2>
+<p>Broadcasts server messages through chat, bossbars or title notifications.</p>
+<p><strong>Related commands or reference:</strong> <code>/announce</code></p>
+<h2>Teleportation and RTP</h2>
+<p>Handles player teleport requests, acceptance and cancellation, random safe destinations and permission-controlled administrative teleportation.</p>
+<p><strong>Related commands or reference:</strong> <code>/tpa, /tpaccept, /rtp, /back</code></p>
+<h2>Homes and sharing</h2>
+<p>Lets players save, rename, move and organize homes, control visibility and invite others to visit.</p>
+<p><strong>Related commands or reference:</strong> <code>/sethome, /homes, /homeshare, /homeinvite</code></p>
+<h2>Warps and discovery</h2>
+<p>Provides server-defined destinations, categories and nearby warp discovery, with management tools for authorized staff.</p>
+<p><strong>Related commands or reference:</strong> <code>/warps, /warpdiscover, /setwarp</code></p>
+<h2>Spawn</h2>
+<p>Lets players return to the configured server spawn and authorized staff set its location.</p>
+<p><strong>Related commands or reference:</strong> <code>/spawn, /setspawn</code></p>
+<h2>Player utilities</h2>
+<p>Offers everyday tools such as flight, repair, healing, feeding, portable workstations, item conversion and player information. Access depends on permissions and configuration.</p>
+<p><strong>Related commands or reference:</strong> <code>/fly, /repair, /craft, /ping</code></p>
+<h2>Nicknames</h2>
+<p>Allows cosmetic player nicknames and lookup of the real username behind an online nickname.</p>
+<p><strong>Related commands or reference:</strong> <code>/nick, /realname</code></p>
+<h2>Administration</h2>
+<p>Provides staff tools for game modes, vanish, damage protection, inventory inspection, maintenance, staff chat and item management.</p>
+<p><strong>Related commands or reference:</strong> <code>/adminmenu, /vanish, /invsee, /maintenance</code></p>
+<h2>Punishments</h2>
+<p>Manages kicks, permanent and temporary bans, IP bans, mutes, warnings and punishment history.</p>
+<p><strong>Related commands or reference:</strong> <code>/ban, /tempmute, /warn, /history</code></p>
+<h2>World management</h2>
+<p>Controls world time, weather, supported game rules, borders and spawn locations, and offers personal time and weather preferences.</p>
+<p><strong>Related commands or reference:</strong> <code>/worldmenu, /worldrule, /worldborder, /ptime</code></p>
+<h2>Economy</h2>
+<p>Provides a built-in economy and supported external provider integration, multiple currencies, payments, balance rankings and administrative balance controls.</p>
+<p><strong>Related commands or reference:</strong> <code>/wallet, /balance, /pay, /eco</code></p>
+<h2>Kits</h2>
+<p>Lets staff define item kits with configurable access, cooldowns and prices, while players browse, preview and claim eligible kits.</p>
+<p><strong>Related commands or reference:</strong> <code>/kits, /kitpreview, /kitadmin</code></p>
+<h2>AFK regions</h2>
+<p>Tracks away status and supports configurable AFK regions for designated server areas.</p>
+<p><strong>Related commands or reference:</strong> <code>/afk</code></p>
+<h2>Rewards</h2>
+<p>Provides configurable rewards that eligible players can browse and claim, including AFK-related rewards where configured.</p>
+<p><strong>Related commands or reference:</strong> <code>/rewards</code></p>
+<h2>MobOptimizer</h2>
+<p>Controls mob population through configurable limits and per-world overrides to help manage entity load.</p>
+<p><strong>Related commands or reference:</strong> <code>MobOptimizer/MobGeneralSettings.yml</code></p>
+<h2>Crossplay</h2>
+<p>Offers Java inventory menus and native Bedrock forms for eligible Floodgate players, with shared server functionality and permission checks. Some actions still use inventory interfaces.</p>
+<p><strong>Related commands or reference:</strong> <code>/guimode</code></p>
+<h2>Integrations</h2>
+<p>Connects to supported optional plugins for economy, permissions, placeholders, Discord and Bedrock functionality. Core features do not require these integrations.</p>
+<p><strong>Related commands or reference:</strong> <code>Plugin Soft Dependencies</code></p>
+<h2>Storage and backups</h2>
+<p>Supports SQLite and configurable MySQL or MariaDB storage, alongside file-based configuration and backup safeguards for supported administrative operations. Server owners should maintain regular independent backups.</p>
+<p><strong>Related commands or reference:</strong> <code>database/storage.yml</code></p>
 </section><section id="Placeholders" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Placeholders</h1><p>Requires PlaceholderAPI and enabled integration. Replace <code>&lt;currency&gt;</code> with a configured currency ID. Values may return <code>Unavailable</code> when the player, provider or storage is unavailable.</p>
 <ul>
 <li><code>%mcompact_balance%</code></li>
