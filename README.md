@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/mcompact-logo.png" width="160" alt="MCompact logo"></p>
+
 # MCompact documentation
 
 Single-repository documentation website for MCompact v0.0.1.
