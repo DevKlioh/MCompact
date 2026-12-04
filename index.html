@@ -1,11 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MCompact • Documentation</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" type="image/png" href="assets/mcompact-logo.png"></head><body><header><button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><a class="brand" href="#Home"><img class="brand-icon" src="assets/mcompact-logo.png" alt="" width="48" height="48"><span class="brand-name">M<span>Compact</span> <small>v0.0.1</small></span></a><button id="theme" aria-label="Toggle color theme">◐ Theme</button></header><aside id="sidebar"><div class="nav-label">DOCUMENTATION</div><nav><a href="#Home">Overview</a><h3>Getting started</h3><a href="#Introduction">Introduction</a><a href="#Installing-MCompact">Installing MCompact</a><a href="#Plugin-Breakdown">Plugin Breakdown</a><a href="#Improvements-over-CMI-and-EssentialsX">Improvements over CMI &amp; EssentialsX</a><a href="#Translation-and-Custom-Messages">Translation &amp; Custom Messages</a><a href="#Java-and-Bedrock">Java &amp; Bedrock</a><h3>Configuring MCompact</h3><a href="#Configuration">Configuration</a><a href="#Commands">Commands</a><a href="#Permissions">Permissions</a><a href="#FAQ">FAQs</a><h3>Modules</h3><a href="#Modules">Modules</a><h3>Reference</h3><a href="#Placeholders">Placeholders</a><a href="#Plugin-Soft-Dependencies">Plugin Soft Dependencies</a><a href="#Text-Commands">Text Commands</a><a href="#Integrations">Integrations</a></nav></aside><main><section id="Home" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Overview</h1><p align="center">
-<img alt="MCompact documentation" loading="eager" src="assets/mcompact-hero.png" width="100%"/>
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>MCompact • Documentation</title><link href="assets/css/style.css" rel="stylesheet"/><link href="assets/images/mcompact-logo.png" rel="icon" type="image/png"/></head><body><header><button aria-expanded="false" aria-label="Toggle navigation" id="menu">☰</button><a class="brand" href="#Home"><img alt="" class="brand-icon" height="48" src="assets/images/mcompact-logo.png" width="48"/><span class="brand-name">M<span>Compact</span> <small>v0.0.2</small></span></a><button aria-label="Toggle color theme" id="theme">◐ Theme</button></header><aside id="sidebar"><div class="nav-label">DOCUMENTATION</div><nav><a href="#Home">Overview</a><h3>Getting started</h3><a href="#Introduction">Introduction</a><a href="#Installing-MCompact">Installing MCompact</a><a href="#Plugin-Breakdown">Plugin Breakdown</a><a href="#Improvements-over-CMI-and-EssentialsX">Improvements over CMI &amp; EssentialsX</a><a href="#Translation-and-Custom-Messages">Translation &amp; Custom Messages</a><a href="#Java-and-Bedrock">Java &amp; Bedrock</a><h3>Configuring MCompact</h3><a href="#Configuration">Configuration</a><a href="#Commands">Commands</a><a href="#Permissions">Permissions</a><a href="#FAQ">FAQs</a><h3>Modules</h3><a href="#Modules">Modules</a><h3>Reference</h3><a href="#Placeholders">Placeholders</a><a href="#Plugin-Soft-Dependencies">Plugin Soft Dependencies</a><a href="#Text-Commands">Text Commands</a><a href="#Integrations">Integrations</a><h3>Releases</h3><a href="versions/index.html">Plugin Versions</a><a href="changelogs/index.html">Plugin Changelogs</a></nav></aside><main><section class="doc" id="Home"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Overview</h1><p align="center">
+<img alt="MCompact documentation" loading="eager" src="assets/images/mcompact-hero.png" width="100%"/>
 </p>
-<p align="center"><strong>Paper / Purpur 26.3+ · Java 25 · Version 0.0.1</strong></p>
+<p align="center"><strong>Paper / Purpur 26.3+ · Java 25 · Version 0.0.2</strong></p>
 <p align="center">A compact Minecraft utility suite for Java and Bedrock communities.</p>
 <p align="center"><a href="#Installing-MCompact"><b>Get started</b></a> · <a href="#Commands">Commands</a> · <a href="#Permissions">Permissions</a></p>
 <hr/>
-<h2>Explore MCompact</h2>
+<h2>What's new in v0.0.2</h2><ul><li>Private container protection and sharing.</li><li>Dynamic permission-based home limits.</li><li>Advanced mob clearing with named-mob protection and configurable exclusions.</li><li>Cached access checks, asynchronous container file writes and batched mob clearing.</li></ul><p><a href="changelogs/v0.0.2.html">Read the full v0.0.2 changelog</a> · <a href="changelogs/v0.0.2.html#Feature-Guide">New feature guide</a></p><h2>Explore MCompact</h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -128,21 +130,21 @@
 </table></div>
 <hr/>
 <h2>Designed for crossplay</h2>
-<p align="center"><img alt="Bedrock teleportation request screenshot" loading="eager" src="assets/bedrock-teleport.png" width="46%"/> <img alt="Bedrock main menu screenshot" loading="eager" src="assets/bedrock-main-menu.png" width="46%"/></p>
+<p align="center"><img alt="Bedrock teleportation request screenshot" loading="eager" src="assets/images/bedrock-teleport.png" width="46%"/> <img alt="Bedrock main menu screenshot" loading="eager" src="assets/images/bedrock-main-menu.png" width="46%"/></p>
 <p><em>Actual in-game Bedrock screenshots. Native forms require compatible Floodgate integration.</em></p>
 <p><a href="#Java-and-Bedrock">Read the compatibility guide</a></p>
 <hr/>
 <p align="center"><strong>MCompact</strong> · Developed by Klioh_</p>
-</section><section id="Introduction" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Introduction</h1><p>MCompact v0.0.1 by Klioh_ combines player utilities, economy, administration, rewards and crossplay menus. Designed for Paper/Purpur 26.3+ with Java 25. See <a href="#Plugin-Breakdown">Plugin breakdown</a>.</p>
-</section><section id="Installing-MCompact" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Installing MCompact</h1><ol>
+</section><section class="doc" id="Introduction"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Introduction</h1><p>MCompact v0.0.2 by Klioh_ combines player utilities, economy, administration, rewards and crossplay menus. Designed for Paper/Purpur 26.3+ with Java 25. See <a href="#Plugin-Breakdown">Plugin breakdown</a>.</p>
+</section><section class="doc" id="Installing-MCompact"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Installing MCompact</h1><ol>
 <li>Back up and stop your Paper/Purpur server (intended target 26.3+, Java 25).</li>
-<li>Place <code>MCompact-v0.0.1.jar</code> in <code>plugins/</code>.</li>
+<li>Place <code>MCompact-v0.0.2.jar</code> in <code>plugins/</code>.</li>
 <li>Install optional integrations as needed.</li>
 <li>Start the server, configure generated YAML files and grant permissions.</li>
 <li>Test <code>/menu</code>, <code>/help</code> and <code>/balance</code>.</li>
 </ol>
 <p>Use <code>/mcompact reload</code> for supported settings; restart for storage changes.</p>
-</section><section id="Plugin-Breakdown" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Plugin Breakdown</h1><p>MCompact provides player utilities, travel, homes, warps, staff tools, punishments, world management, economy, kits, AFK rewards, MobOptimizer and native Bedrock forms. SQLite is the default storage option; MySQL and MariaDB are supported.</p>
+</section><section class="doc" id="Plugin-Breakdown"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Plugin Breakdown</h1><p>MCompact provides player utilities, travel, homes, warps, staff tools, punishments, world management, economy, kits, AFK rewards, MobOptimizer and native Bedrock forms. SQLite is the default storage option; MySQL and MariaDB are supported.</p>
 <h2>Economy</h2>
 <p>MCompact prefers ownership of <code>/balance</code>, <code>/pay</code>, <code>/eco</code> and <code>/announce</code>. AUTO selects supported external providers before internal economy on first use. Existing provider locks protect balances. External payments default to enabled; verify provider capabilities and use <code>/economyinfo</code>. Currency symbols and precision are configurable.</p>
 <pre><code class="language-yaml">economy:
@@ -151,8 +153,8 @@
     allow-external: true
 </code></pre>
 <p>Never blindly retry uncertain external transactions.</p>
-</section><section id="Improvements-over-CMI-and-EssentialsX" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Improvements over CMI &amp; EssentialsX</h1><p>MCompact focuses on consolidated configuration, native Floodgate forms, integrated AFK and periodic rewards, mob population controls, external economy routing and nine editable message locales. These are design strengths, not claims that CMI or EssentialsX lack these features. No comparative performance or feature-parity benchmark is claimed.</p>
-</section><section id="Translation-and-Custom-Messages" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Translation &amp; Custom Messages</h1><p>Edit the individual files in <code>plugins/MCompact/messages/</code>. Select <code>language: es_ES</code> in <code>config.yml</code>, then run <code>/mcompact reload</code>. English is the default and fallback.</p>
+</section><section class="doc" id="Improvements-over-CMI-and-EssentialsX"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Improvements over CMI &amp; EssentialsX</h1><p>MCompact focuses on consolidated configuration, native Floodgate forms, integrated AFK and periodic rewards, mob population controls, external economy routing and nine editable message locales. These are design strengths, not claims that CMI or EssentialsX lack these features. No comparative performance or feature-parity benchmark is claimed.</p>
+</section><section class="doc" id="Translation-and-Custom-Messages"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Translation &amp; Custom Messages</h1><p>Edit the individual files in <code>plugins/MCompact/messages/</code>. Select <code>language: es_ES</code> in <code>config.yml</code>, then run <code>/mcompact reload</code>. English is the default and fallback.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -200,12 +202,12 @@
 </tbody>
 </table></div>
 <p>Preserve placeholders and color codes. Some hardcoded GUI labels and dynamic responses remain English. GUI and help text can also be configured in <code>others/gui.yml</code> and <code>messages/help.yml</code>.</p>
-</section><section id="Java-and-Bedrock" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Java &amp; Bedrock</h1><p>Java uses inventory menus. With Floodgate available, eligible Bedrock players can use native forms. <code>/guimode auto|inventory|form</code> selects the preferred interface. Native forms use text rather than inventory item models; inventory-based item editing and workstations remain inventory interactions. Some workflows use chat or text fallback. Both interfaces share backend permission and transaction checks. Test form submission, cancellation, reload and resource-pack rendering on your actual clients.</p>
+</section><section class="doc" id="Java-and-Bedrock"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Java &amp; Bedrock</h1><p>Java uses inventory menus. With Floodgate available, eligible Bedrock players can use native forms. <code>/guimode auto|inventory|form</code> selects the preferred interface. Native forms use text rather than inventory item models; inventory-based item editing and workstations remain inventory interactions. Some workflows use chat or text fallback. Both interfaces share backend permission and transaction checks. Test form submission, cancellation, reload and resource-pack rendering on your actual clients.</p>
 <h2>Form examples</h2>
-<p><img alt="Bedrock teleportation request screenshot" loading="lazy" src="assets/bedrock-teleport.png"/></p>
-<p><img alt="Bedrock main menu screenshot" loading="lazy" src="assets/bedrock-main-menu.png"/></p>
+<p><img alt="Bedrock teleportation request screenshot" loading="lazy" src="assets/images/bedrock-teleport.png"/></p>
+<p><img alt="Bedrock main menu screenshot" loading="lazy" src="assets/images/bedrock-main-menu.png"/></p>
 <p>Actual in-game screenshots showing the teleportation request and main menu on Bedrock Edition.</p>
-</section><section id="Configuration" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Configuration</h1><p>All paths are relative to <code>plugins/MCompact/</code>.</p>
+</section><section class="doc" id="Configuration"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Configuration</h1><p>All paths are relative to <code>plugins/MCompact/</code>.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -273,7 +275,7 @@
 </tbody>
 </table></div>
 <p>Preserve YAML indentation and key names. Use <code>/mcompact reload</code> after supported changes; restart after storage changes. Back up configuration before editing. Messages support legacy colors and visual MiniMessage formatting, including gradients. Custom GUI models require a matching resource pack.</p>
-</section><section class="doc" id="Commands"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Commands</h1><label class="filter">Filter commands <input data-filter="Commands" placeholder="Search names, descriptions, permissions…" type="search"/><span aria-live="polite"></span></label><p>Use <code>/help</code> for permission-filtered help. Configure commands in <code>others/commands.yml</code>.</p>
+<h2>New configuration sections</h2><p><code>private-containers.messages</code> and <code>Killallmobs_Commands</code> are in config.yml. See the <a href="changelogs/v0.0.2.html#Feature-Guide">new feature guide</a>.</p></section><section class="doc" id="Commands"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Commands</h1><label class="filter">Filter commands <input data-filter="Commands" placeholder="Search names, descriptions, permissions…" type="search"/><span aria-live="polite"></span></label><p>Use <code>/help</code> for permission-filtered help. Configure commands in <code>others/commands.yml</code>.</p>
 <div class="reference-category" data-category="Core, Menus &amp; Settings"><h2>Core, Menus &amp; Settings (7)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Command</th>
@@ -445,7 +447,7 @@
 <td>—</td>
 <td>Return to your previous location</td>
 <td><code>mcompact.back</code></td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Homes &amp; Sharing"><h2>Homes &amp; Sharing (14)</h2><div class="table-wrap"><table><thead>
+</tr></tbody></table></div></div><div class="reference-category" data-category="Homes &amp; Sharing"><h2>Homes &amp; Sharing (15)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Command</th>
 <th>Aliases</th>
@@ -522,7 +524,7 @@
 <td>—</td>
 <td>Visit a shared home</td>
 <td><code>mcompact.visithome</code></td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Warps &amp; Spawn"><h2>Warps &amp; Spawn (11)</h2><div class="table-wrap"><table><thead>
+</tr><tr><td>/setprivate</td><td>—</td><td>Protect and share private containers</td><td>mcompact.setprivate</td></tr></tbody></table></div></div><div class="reference-category" data-category="Warps &amp; Spawn"><h2>Warps &amp; Spawn (11)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Command</th>
 <th>Aliases</th>
@@ -738,7 +740,7 @@
 <td>—</td>
 <td>Resolve an online nickname</td>
 <td><code>mcompact.realname</code></td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Server Administration"><h2>Server Administration (20)</h2><div class="table-wrap"><table><thead>
+</tr></tbody></table></div></div><div class="reference-category" data-category="Server Administration"><h2>Server Administration (21)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Command</th>
 <th>Aliases</th>
@@ -845,7 +847,7 @@
 <td>—</td>
 <td>Clear visible chat history</td>
 <td><code>mcompact.clearchat</code></td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Item Management"><h2>Item Management (8)</h2><div class="table-wrap"><table><thead>
+</tr><tr><td>/killall</td><td>—</td><td>Clear eligible mobs across loaded worlds</td><td>mcompact.killall</td></tr></tbody></table></div></div><div class="reference-category" data-category="Item Management"><h2>Item Management (8)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Command</th>
 <th>Aliases</th>
@@ -1185,7 +1187,7 @@
 </tr></tbody></table></div></div>
 <p>Examples: <code>/pay Alex 100</code>, <code>/eco give Alex 100</code>, <code>/guimode form</code>, <code>/mcompact reload</code>. Follow confirmation prompts.</p>
 </section><section class="doc" id="Permissions"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Permissions</h1><label class="filter">Filter permissions <input data-filter="Permissions" placeholder="Search names, descriptions, permissions…" type="search"/><span aria-live="polite"></span></label><p>Grant permissions using your permission manager. Defaults below are declared in the plugin descriptor.</p>
-<div class="reference-category" data-category="Core, Menus &amp; Settings"><h2>Core, Menus &amp; Settings (10)</h2><div class="table-wrap"><table><thead>
+<div class="reference-category" data-category="Core, Menus &amp; Settings"><h2>Core, Menus &amp; Settings (12)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Permission</th>
 <th>Default</th>
@@ -1314,7 +1316,7 @@
 </tr><tr>
 <td><code>mcompact.teleport.bypass.warmup</code></td>
 <td>op</td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Homes &amp; Sharing"><h2>Homes &amp; Sharing (15)</h2><div class="table-wrap"><table><thead>
+</tr></tbody></table></div></div><div class="reference-category" data-category="Homes &amp; Sharing"><h2>Homes &amp; Sharing (24)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Permission</th>
 <th>Default</th>
@@ -1364,7 +1366,7 @@
 </tr><tr>
 <td><code>mcompact.visithome</code></td>
 <td>true</td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Warps &amp; Spawn"><h2>Warps &amp; Spawn (12)</h2><div class="table-wrap"><table><thead>
+</tr><tr><td>mcompact.setprivate</td><td>true</td></tr><tr><td>mcompact.sethome.multiple.unlimited</td><td>false</td></tr><tr><td>mcompact.setprivate.create</td><td>true</td></tr><tr><td>mcompact.setprivate.share</td><td>true</td></tr><tr><td>mcompact.setprivate.unshare</td><td>true</td></tr><tr><td>mcompact.setprivate.remove</td><td>true</td></tr><tr><td>mcompact.setprivate.list</td><td>true</td></tr><tr><td>mcompact.setprivate.info</td><td>true</td></tr><tr><td>mcompact.setprivate.bypass</td><td>op</td></tr></tbody></table></div></div><div class="reference-category" data-category="Warps &amp; Spawn"><h2>Warps &amp; Spawn (12)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Permission</th>
 <th>Default</th>
@@ -1529,7 +1531,7 @@
 </tr><tr>
 <td><code>mcompact.seen</code></td>
 <td>op</td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Server Administration"><h2>Server Administration (25)</h2><div class="table-wrap"><table><thead>
+</tr></tbody></table></div></div><div class="reference-category" data-category="Server Administration"><h2>Server Administration (30)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Permission</th>
 <th>Default</th>
@@ -1609,7 +1611,7 @@
 </tr><tr>
 <td><code>mcompact.admin.protected</code></td>
 <td>false</td>
-</tr></tbody></table></div></div><div class="reference-category" data-category="Item Management"><h2>Item Management (8)</h2><div class="table-wrap"><table><thead>
+</tr><tr><td>mcompact.killall</td><td>op</td></tr><tr><td>mcompact.killall.mob</td><td>op</td></tr><tr><td>mcompact.killall.mobs</td><td>op</td></tr><tr><td>mcompact.killall.world</td><td>op</td></tr><tr><td>mcompact.killall.global</td><td>op</td></tr></tbody></table></div></div><div class="reference-category" data-category="Item Management"><h2>Item Management (8)</h2><div class="table-wrap"><table><thead>
 <tr>
 <th>Permission</th>
 <th>Default</th>
@@ -1915,12 +1917,12 @@
 <td><code>mcompact.service.cost.bypass.fly</code></td>
 <td>op</td>
 </tr></tbody></table></div></div>
-</section><section id="FAQ" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>FAQs</h1><p><strong>Do I need every integration?</strong> No. Optional plugins enable specific features.</p>
+<p>Dynamic home limit nodes: <code>mcompact.sethome.multiple.&lt;number&gt;</code>. These are evaluated dynamically and are not individually declared.</p></section><section class="doc" id="FAQ"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>FAQs</h1><p><strong>Do I need every integration?</strong> No. Optional plugins enable specific features.</p>
 <p><strong>Can Bedrock players use menus?</strong> Yes, eligible Floodgate players can use native forms; inventory or text fallback is available.</p>
 <p><strong>Can I customize colors and messages?</strong> Yes, through the messages and GUI settings.</p>
 <p><strong>Can I use multiple currencies?</strong> Yes, subject to provider precision and availability.</p>
 <p><strong>Does MCompact guarantee zero lag or duplication?</strong> No. It includes performance controls and transaction safeguards, but live workload and provider behavior matter.</p>
-</section><section id="Modules" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Modules</h1><p>Explore what each MCompact module does and how it can help manage your server. Features depend on configuration, permissions and optional integrations where applicable.</p>
+</section><section class="doc" id="Modules"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Modules</h1><p>Explore what each MCompact module does and how it can help manage your server. Features depend on configuration, permissions and optional integrations where applicable.</p>
 <h2>Core and help</h2>
 <p>Provides the main plugin management commands and an interactive help directory so players and administrators can discover available commands.</p>
 <p><strong>Related commands or reference:</strong> <code>/mcompact, /help</code></p>
@@ -1937,7 +1939,7 @@
 <p>Handles player teleport requests, acceptance and cancellation, random safe destinations and permission-controlled administrative teleportation.</p>
 <p><strong>Related commands or reference:</strong> <code>/tpa, /tpaccept, /rtp, /back</code></p>
 <h2>Homes and sharing</h2>
-<p>Lets players save, rename, move and organize homes, control visibility and invite others to visit.</p>
+<p>Lets players save, rename, move and organize homes, control visibility and invite others to visit. Includes private container protection and sharing, plus dynamic numeric home limits. See <a href="changelogs/v0.0.2.html#Feature-Guide">the new feature guide</a>.</p>
 <p><strong>Related commands or reference:</strong> <code>/sethome, /homes, /homeshare, /homeinvite</code></p>
 <h2>Warps and discovery</h2>
 <p>Provides server-defined destinations, categories and nearby warp discovery, with management tools for authorized staff.</p>
@@ -1952,7 +1954,7 @@
 <p>Allows cosmetic player nicknames and lookup of the real username behind an online nickname.</p>
 <p><strong>Related commands or reference:</strong> <code>/nick, /realname</code></p>
 <h2>Administration</h2>
-<p>Provides staff tools for game modes, vanish, damage protection, inventory inspection, maintenance, staff chat and item management.</p>
+<p>Provides staff tools for game modes, vanish, damage protection, inventory inspection, maintenance, staff chat and item management. Includes permission-controlled mob clearing with confirmation and exclusions.</p>
 <p><strong>Related commands or reference:</strong> <code>/adminmenu, /vanish, /invsee, /maintenance</code></p>
 <h2>Punishments</h2>
 <p>Manages kicks, permanent and temporary bans, IP bans, mutes, warnings and punishment history.</p>
@@ -1984,7 +1986,7 @@
 <h2>Storage and backups</h2>
 <p>Supports SQLite and configurable MySQL or MariaDB storage, alongside file-based configuration and backup safeguards for supported administrative operations. Server owners should maintain regular independent backups.</p>
 <p><strong>Related commands or reference:</strong> <code>database/storage.yml</code></p>
-</section><section id="Placeholders" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Placeholders</h1><p>Requires PlaceholderAPI and enabled integration. Replace <code>&lt;currency&gt;</code> with a configured currency ID. Values may return <code>Unavailable</code> when the player, provider or storage is unavailable.</p>
+</section><section class="doc" id="Placeholders"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Placeholders</h1><p>Requires PlaceholderAPI and enabled integration. Replace <code>&lt;currency&gt;</code> with a configured currency ID. Values may return <code>Unavailable</code> when the player, provider or storage is unavailable.</p>
 <ul>
 <li><code>%mcompact_balance%</code></li>
 <li><code>%mcompact_balance_&lt;currency&gt;%</code></li>
@@ -2001,7 +2003,7 @@
 <li><code>%mcompact_nickname%</code></li>
 <li><code>%mcompact_nickname_plain%</code></li>
 </ul>
-</section><section id="Plugin-Soft-Dependencies" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Plugin Soft Dependencies</h1><ul>
+</section><section class="doc" id="Plugin-Soft-Dependencies"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Plugin Soft Dependencies</h1><ul>
 <li>LuckPerms</li>
 <li>DiscordSRV</li>
 <li>PlaceholderAPI</li>
@@ -2015,7 +2017,7 @@
 <li>CoinsEngine</li>
 </ul>
 <p>Geyser provides crossplay connectivity; PrimaChat and Tabby have optional presentation integrations. See <a href="#Integrations">Integrations</a>.</p>
-</section><section id="Text-Commands" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Text Commands</h1><div class="table-wrap"><table>
+</section><section class="doc" id="Text-Commands"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Text Commands</h1><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>Example</th>
@@ -2050,7 +2052,7 @@
 </tbody>
 </table></div>
 <p>Visual formatting supports legacy <code>&amp;a</code>, RGB <code>&amp;#55FF99</code> and visual MiniMessage gradients such as <code>&lt;gradient:#55FF99:#55AAFF&gt;Welcome&lt;/gradient&gt;</code>. Interactive tags are not supported by the shared formatter.</p>
-</section><section id="Integrations" class="doc"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Integrations</h1><div class="table-wrap"><table>
+</section><section class="doc" id="Integrations"><div class="eyebrow">MCOMPACT / DOCUMENTATION</div><h1>Integrations</h1><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>Plugin</th>
@@ -2093,4 +2095,4 @@
 </tbody>
 </table></div>
 <p>Use <code>/mcompact integrations</code> to inspect detection. Detection is not a runtime compatibility guarantee. Discord notifications are disabled by default. Configure <code>discordsrv.events</code> in <code>others/integrations.yml</code> with channel IDs and enable the desired events; <code>channels</code> supports multiple destinations. Keep credentials private. DisSRVPlus is not required or integrated.</p>
-</section><footer> MCompact · Developed by Klioh_ <a href="#Home">Back to top ↑</a></footer></main><script src="assets/script.js"></script></body></html>
+</section><footer> MCompact · Developed by Klioh_ <a href="#Home">Back to top ↑</a></footer></main><script src="assets/js/script.js"></script></body></html>

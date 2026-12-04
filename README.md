@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/mcompact-hero.png" alt="MCompact — All-in one core plugin" width="100%">
+  <img src="assets/images/mcompact-hero.png" alt="MCompact — All-in one core plugin" width="100%">
 </p>
 
 <h1 align="center">MCompact</h1>
@@ -9,7 +9,7 @@
   <a href="https://discord.gg/D9NkMAMTd3"><img src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord"></a>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.0.1-80502D" alt="Version 0.0.1">
+  <img src="https://img.shields.io/badge/Version-0.0.2-80502D" alt="Version 0.0.2">
   <img src="https://img.shields.io/badge/Paper%20%2F%20Purpur-26.3%2B-56852D" alt="Paper / Purpur 26.3+">
   <img src="https://img.shields.io/badge/Java-25-C28A39" alt="Java 25">
   <img src="https://img.shields.io/badge/Clients-Java%20%26%20Bedrock-466522" alt="Java and Bedrock">
@@ -18,6 +18,10 @@
 ## About MCompact
 
 MCompact is an all-in-one Minecraft core plugin designed to simplify server management. It brings essential player utilities, economy, teleportation, administration, rewards, world management and mob optimization together in one customizable package, with support for Java and Bedrock communities.
+
+## Plugin Versions & Changelogs
+
+[Plugin Versions](https://devklioh.github.io/MCompact/versions/) · [Plugin Changelogs](https://devklioh.github.io/MCompact/changelogs/)
 
 ## Key features
 
@@ -42,7 +46,7 @@ MCompact is an all-in-one Minecraft core plugin designed to simplify server mana
 - Give Java and Bedrock players access to shared server features through interfaces suited to their clients.
 - Control access through granular permissions, configurable settings and per-world options where supported.
 
-Version 0.0.1 declares **162 commands and 218 permission nodes**. Availability depends on permissions, configuration and installed integrations.
+Version 0.0.2 declares **164 commands and 234 permission nodes**. Availability depends on permissions, configuration and installed integrations.
 
 ## Requirements
 
@@ -56,7 +60,7 @@ Version 0.0.1 declares **162 commands and 218 permission nodes**. Availability d
 ## Getting started
 
 1. Back up and stop your server.
-2. Place `MCompact-v0.0.1.jar` in the `plugins/` folder.
+2. Place `MCompact-v0.0.2.jar` in the `plugins/` folder.
 3. Install any optional integrations you need.
 4. Start the server and customize the generated configuration files and permissions.
 5. Use `/menu` or `/help` to explore the available features.
@@ -91,6 +95,10 @@ Geyser is used for Java–Bedrock crossplay and is not a declared MCompact soft 
 | `/kits` | Browse available kits. |
 | `/kitadmin` | Manage kit definitions. |
 | `/sethome`, `/home`, `/rtp` | Save homes and use teleportation features. |
+
+| `/setprivate` | Protect and share containers. |
+| `/killall` | Clear eligible mobs in loaded chunks. |
+| `/mcompact version` | View the installed plugin version. |
 
 Commands are permission-controlled. See the Wiki for complete syntax and permission nodes.
 
@@ -129,5 +137,5 @@ Visit the official Wiki for installation guides, configuration, commands, permis
 When requesting support, include your MCompact version, server software and version, Java version, relevant integrations, steps to reproduce the issue and any relevant console errors. Remove passwords, database credentials and other private information before sharing logs or configuration files.
 
 ---
-<p align="center"><img src="assets/mcompact-logo.png" width="100" alt="MCompact logo"></p>
+<p align="center"><img src="assets/images/mcompact-logo.png" width="100" alt="MCompact logo"></p>
 <p align="center"><strong>MCompact — All-in one core plugin</strong><br>Developed by Klioh_</p>
